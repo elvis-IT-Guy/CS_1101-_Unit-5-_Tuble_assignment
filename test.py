@@ -1,15 +1,10 @@
-books = ["The Alchemist", "1984", "Moby Dick", "Pride and Prejudice"]
-print("Starting list:", books)
+borrower = ("John Doe", "B1023", "2025-10-15")
 
-books.append("Things Fall Apart")
-books.append("Half of a Yellow Sun")
-print("After adding two books:", books)
+try:
+    borrower[0] = "Jane Doe"
+except TypeError as error:
+    print("Error:", error)
 
-if "Moby Dick" in books:
-    books.remove("Moby Dick")  # this copy is damaged
-print("After removing the damaged book:", books)
-
-books.sort()
-print("Final list (A to Z):", books)
-
-
+print("Number of fields:", len(borrower))
+for item in borrower:
+    print(item)
