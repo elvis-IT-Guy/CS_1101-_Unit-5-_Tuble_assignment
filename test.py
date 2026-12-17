@@ -1,10 +1,6 @@
-borrower = ("John Doe", "B1023", "2025-10-15")
+book_info = ("The Alchemist", "Paulo Coelho", 1988)  # packing
 
-try:
-    borrower[0] = "Jane Doe"
-except TypeError as error:
-    print("Error:", error)
-
-print("Number of fields:", len(borrower))
-for item in borrower:
-    print(item)
+(title, author, year) = book_info  # unpacking
+print("Title:", title)
+print("Author:", author)
+print("Year:", year)
